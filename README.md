@@ -6,7 +6,12 @@ The guide is where players can look up the rules and the DAO Charter.
 **The forum and guide are still in preparation.** The community page shows sample posts
 and an example guide article. They are previews. There is no sign-up or posting here.
 
-## Pip’s places
+## Pip the Bot is coming.
+
+Choose a place on [Pip’s map](https://malign.io/map.html). The garden and workshop have their
+own talk corners. Pick “What’s your name?” for Pip’s prepared answer. It opens on the page,
+without typing, an account or a connection to ChatGPT.
+
 
 Children under 13 can pick a question in [Pip’s garden](https://malign.me/kids-talk.html).
 Teenagers aged 13–17 can find a question in [the workshop](https://malign.tech/teens-talk.html).
@@ -14,6 +19,12 @@ Talk about it with someone nearby. Keep your name, school and location private.
 
 The idea boxes let you draw a postcard and save it on your own device. You can show it to
 someone you trust. No account or payment is needed. Postcard uploads stay closed.
+
+## Reading the previews
+
+From the crossroads, adults can choose the [forum preview](https://malign.io/#adults-talk)
+or the [guide preview](https://malign.io/#adults-guide). The larger view has its own
+[forum](https://malign.io/#seniors-talk) and [guide](https://malign.io/#seniors-guide) paths.
 
 ## For maintainers
 
