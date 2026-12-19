@@ -22,6 +22,22 @@ A helpful answer might be “Keep captions visible long enough to finish the sen
 3. Review the [adult discussion preview](https://malign.io/#adults-talk) or its [larger view](https://malign.io/#seniors-talk). Sample topics cannot record a post.
 4. After an approved change, add a short answer to the relevant guide, link the decision and tell readers what still needs checking.
 
+## From the music room to a useful answer
+
+**Fictional example for adult readers.** A question can lead to a guide entry without copying a visitor’s words. In a checkout of the [game](https://github.com/theRaven-cod3X/Mgmt--the-kids-3), start the local server with `npm start`. Read `/community.html#proposal` or the [source of the example](https://github.com/theRaven-cod3X/Mgmt--the-kids-3/blob/main/public/community.html). The live forum can stay closed.
+
+> Pip, when three neighbours wake an empty square, could I see the note with the sound off?
+
+**A draft reply.** “I’d mark the middle square with a music note. Its three neighbours bring it to life on the next turn. You could follow along in silence.”
+
+**Check what is true.** The [rules behind the board](https://github.com/theRaven-cod3X/Mgmt--the-kids-3/blob/main/docs/MANUAL.md#2-the-rules-behind-the-board) say an empty square with exactly three living neighbours comes alive. The music note is a proposed visual cue. It appears in the drawing only.
+
+**Take the reading path.** Open the example with Enter. Compare Game rules with the Music room. In either preview, switch to larger text in a fresh tab. Keep the same section through refresh. Close the size menu with Escape and follow the sample proposal back. No one has to sign in or type an answer.
+
+**Ask one more question.** “Could you find the new square without colour or movement?” A reviewer can try it with the sound off and a keyboard. If the drawing or wording fails, return it for revision. If it helps, propose the wording for a person to check against the handbook and audience. This makes no change to Pip’s prepared answers or training examples.
+
+For a proposed game change, continue to [the adult worksheet](PROPOSALS.md). For a question about why even a successful vote can take time, compare [the two clocks](PROPOSALS.md#read-the-two-clocks) with the [open review question](https://github.com/theRaven-cod3X/Mgmt--the-kids-3/blob/main/meta/analysis/DAO-REVIEW.md#question-for-the-community).
+
 ## Before sharing
 
 Use a pseudonym. Omit legal names, contact details, account identifiers, wallet addresses, receipts, invite codes and private chat. A screenshot may include a notification, browser tab, QR code or previous player. Prefer a fictional example over an original capture.
