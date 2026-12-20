@@ -38,6 +38,12 @@ A helpful answer might be “Keep captions visible long enough to finish the sen
 
 For a proposed game change, continue to [the adult worksheet](PROPOSALS.md). For a question about why even a successful vote can take time, compare [the two clocks](PROPOSALS.md#read-the-two-clocks) with the [open review question](https://github.com/theRaven-cod3X/Mgmt--the-kids-3/blob/main/meta/analysis/DAO-REVIEW.md#question-for-the-community).
 
+### Follow one Senate field in the local preview
+
+With the game server running, open `/forum.html#room-music`. Expand **Music** and choose **Music in the guide**. The guide highlights the same field at `/wiki.html#field-music`. Choose **Seat 21** to open `/dao.html#senate-music`. For larger text, start at `/forum.html?slow=1#room-music` and follow the same links.
+
+The guide’s **Project READMEs** link opens the local project index. Find The-forum’s README at `/project-guides.html#community`. These preview links do not open the live forum or grant permission to edit the wiki.
+
 ## Before sharing
 
 Use a pseudonym. Omit legal names, contact details, account identifiers, wallet addresses, receipts, invite codes and private chat. A screenshot may include a notification, browser tab, QR code or previous player. Prefer a fictional example over an original capture.

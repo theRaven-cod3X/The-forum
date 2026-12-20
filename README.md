@@ -11,7 +11,7 @@
 | Children under 13 | [Garden talk corner](https://malign.me/kids-talk.html) · Pick “What’s your name?” and imagine Pip’s landing. | [Project map](https://raven.malign.me/#talk) · [Roadmap](https://raven.malign.me/roadmap.html) | [Garden](https://malign.me/) |
 | Teenagers aged 13–17 | [Workshop talk corner](https://malign.tech/teens-talk.html) · Try arguing both sides of a question. | [Project map](https://raven.malign.tech/#talk) · [Roadmap](https://raven.malign.tech/roadmap.html) | [Workshop](https://malign.tech/) |
 | Adults aged 18+ | [Forum preview](https://malign.io/#adults-talk) · [Guide preview](https://malign.io/#adults-guide) | [Project map](https://raven.gameoflife.digital/#community) · [Roadmap](https://raven.gameoflife.digital/roadmap.html) | [Adult map](https://malign.io/map.html#adults) |
-| Adults who prefer a larger, slower view | [Forum preview](https://malign.io/#seniors-talk) · [Guide preview](https://malign.io/#seniors-guide) | [Project map](https://raven.seniors.gameoflife.digital/#community) · [Roadmap](https://raven.seniors.gameoflife.digital/roadmap.html) | [Larger map](https://malign.io/map.html#seniors) |
+| Adults who prefer a larger, slower view | [Forum preview](https://malign.io/#seniors-talk) · [Guide preview](https://malign.io/#seniors-guide) | [Project map](https://crypto.gameoflife.digital/#community) · [Roadmap](https://crypto.gameoflife.digital/roadmap.html) | [Larger map](https://malign.io/map.html#seniors) |
 
 The two talk corners use prepared answers. Nothing you choose is sent. Show a drawing to someone beside you. Keep your name, school and location private. Youth activities never ask for registration, money, a wallet or an upload.
 
